@@ -2,6 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import '../controllers/controller.dart';
 import '../utils/utils.dart';
+import '../view/view.dart';
+
+
 
 class App extends StatelessWidget {
   const App({super.key});
@@ -14,6 +17,7 @@ class App extends StatelessWidget {
       darkTheme: AppThemes.dark,
       themeMode: themeController.theme,
       defaultTransition: Transition.fade,
+      home: SplashScreen(),
     );
   }
 }
