@@ -21,7 +21,7 @@ class AuthController extends GetxController{
     _isLoggedIn.value = _storage.read('isLoggedIn') ?? false;
   }
 
-  void setFristTimeDone(){
+  void setFirstTimeDone(){
     _isFirstTime.value = false;
     _storage.write('isFirstTime', false);
   }
